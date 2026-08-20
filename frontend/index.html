@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood Bank Inventory Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>🩸 Blood Bank Management</h1>
+        <button id="refresh-btn">Refresh Inventory</button>
+    </header>
+
+    <main>
+        <section>
+            <h2>Current Inventory</h2>
+            <div id="inventory-grid" class="grid"></div>
+        </section>
+
+        <section>
+            <h2>Register New Donor</h2>
+            <form id="donor-form">
+                <input type="text" name="firstName" placeholder="First name" required>
+                <input type="text" name="lastName" placeholder="Last name" required>
+                <input type="email" name="email" placeholder="Email" required>
+                <select name="bloodType" required>
+                    <option value="">Blood type</option>
+                    <option>A+</option><option>A-</option>
+                    <option>B+</option><option>B-</option>
+                    <option>AB+</option><option>AB-</option>
+                    <option>O+</option><option>O-</option>
+                </select>
+                <input type="date" name="dateOfBirth" required>
+                <button type="submit">Register Donor</button>
+                <p id="register-status"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
